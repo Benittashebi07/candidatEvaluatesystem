@@ -1,0 +1,6 @@
+1|What is Java?|A programming language|A beverage|An OS|A markup language|A
+2|Which keyword is used for inheritance in Java?|use|inherits|extends|implements|C
+3|Which method starts a thread?|run()|execute()|start()|init()|C
+4|What is OOP?|Object Oriented Programming|Open Office Project|Optional Operation Process|None|A
+5|Which is NOT a Java feature?|Object-oriented|Low-level|Secure|Platform independent|B
+6|Which collection allows duplicate elements?|Set|List|Map|Tree|B
